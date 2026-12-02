@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { useInView } from 'motion/react';
 import { BadgeCheck, GraduationCap, Heart } from 'lucide-react';
-import ramataPhoto from 'figma:asset/Portrait Ramata.png';
+import ramataPhoto from '../../assets/portrait-profil.png';
 import { useRef } from 'react';
 import { trackEvent } from '../lib/analytics';
 
@@ -91,11 +91,11 @@ export function AboutSection() {
               <div className="absolute -top-3 -left-3 w-16 h-8 bg-[var(--portfolio-tape)] border border-[var(--portfolio-tape-border)] transform rotate-45" />
 
               <div className="aspect-square bg-[var(--portfolio-soft)] border-2 border-black rounded-lg flex flex-col items-center justify-center relative overflow-hidden p-6">
-                <div className="w-full max-w-[17rem] aspect-[3/5] border-4 border-black bg-white shadow-lg rounded-[1.75rem] overflow-hidden">
+                <div className="w-full max-w-[17rem] aspect-square border-4 border-black bg-white shadow-lg rounded-[1.75rem] overflow-hidden">
                   <img
                     src={ramataPhoto}
-                    alt="Photo de Ramata SISSOKO"
-                    className="w-full h-full object-cover object-center rounded-[1.5rem] bg-[var(--portfolio-photo-bg)]"
+                    alt="Portrait illustré de Ramata SISSOKO"
+                    className="w-full h-full object-contain rounded-[1.5rem] bg-[var(--portfolio-photo-bg)]"
                   />
                 </div>
 

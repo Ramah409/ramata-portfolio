@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { useInView } from 'motion/react';
 import { Mail, Phone } from 'lucide-react';
-import ramataPhoto from 'figma:asset/Portrait Ramata.png';
+import ramataPhoto from '../../assets/portrait-profil.png';
 import { useRef, useState } from 'react';
 import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
@@ -340,12 +340,12 @@ export function ContactSection() {
               <motion.div
                 animate={{ rotate: [0, 5, -5, 0] }}
                 transition={{ duration: 2, repeat: Infinity }}
-                className="w-24 sm:w-28 aspect-[3/4] bg-white border-4 border-black rounded-2xl shadow-lg overflow-hidden"
+                className="w-24 sm:w-28 aspect-square bg-white border-4 border-black rounded-2xl shadow-lg overflow-hidden"
               >
                 <img
                   src={ramataPhoto}
-                  alt="Photo de Ramata SISSOKO"
-                  className="w-full h-full object-cover object-center rounded-[0.9rem] bg-[var(--portfolio-soft)]"
+                  alt="Portrait illustré de Ramata SISSOKO"
+                  className="w-full h-full object-contain rounded-[0.9rem] bg-[var(--portfolio-soft)]"
                 />
               </motion.div>
             </div>
