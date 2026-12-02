@@ -22,17 +22,17 @@ type SkillCard = {
 const skills: SkillCard[] = [
   {
     icon: Store,
-    title: 'CMS et création de site',
-    content: 'WordPress, WooCommerce, Elementor, Woodmart',
+    title: 'CMS et conception de sites',
+    content: 'WordPress, WooCommerce, Elementor, WoodMart',
     description:
-      "Je crée et personnalise des sites WordPress sur mesure pour présenter une activité, une marque ou une boutique en ligne.",
+      "Je réalise des sites WordPress sur mesure pour présenter une activité ou une marque, ou pour vendre en ligne.",
   },
   {
     icon: Palette,
     title: 'Identité visuelle et maquettes',
     content: 'Canva, Figma',
     description:
-      "J’utilise Figma et Canva pour créer des visuels, organiser les idées et donner au projet une identité qui attire l’œil dès les premières secondes.",
+      "J’utilise Figma et Canva pour préparer les maquettes, organiser les idées et donner au projet une identité visuelle cohérente.",
   },
   {
     icon: Monitor,
@@ -60,14 +60,14 @@ const skills: SkillCard[] = [
     title: 'Bases de données',
     content: 'PostgreSQL, pgAdmin',
     description:
-      "Je structure et vérifie les données nécessaires au fonctionnement d’un site : comptes utilisateurs, contenus, informations enregistrées et contraintes en base.",
+      "Je structure les données d’un site, comme les comptes et les contenus, et je vérifie qu’elles respectent les contraintes de la base.",
   },
   {
     icon: Briefcase,
     title: 'Bureautique',
     content: 'Pack Office',
     description:
-      "Organisation des informations, création de documents clairs et suivi simple d’un projet.",
+      "Organisation des informations, rédaction de documents clairs et suivi de projet.",
   },
 ];
 
@@ -110,8 +110,8 @@ export function SkillsSection() {
             <div className="absolute -bottom-2 left-0 right-0 h-1 bg-black" />
           </h2>
           <p className="text-base md:text-lg text-black mt-8 max-w-3xl mx-auto">
-            Mes compétences couvrent le front-end, le back-end, les bases de données, le CMS et les
-            outils qui m’aident à concevoir, tester et organiser mes projets web.
+            Mes compétences couvrent le front-end, le back-end, les bases de données et les CMS.
+            J’utilise aussi des outils pour concevoir, tester et organiser mes projets web.
           </p>
         </motion.div>
 

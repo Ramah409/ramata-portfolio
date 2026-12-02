@@ -35,7 +35,7 @@ const marqueeItems: Array<{ label: string; logo: MarqueeLogoType }> = [
   { label: 'Claude', logo: 'claude' },
   { label: 'ChatGPT', logo: 'chatgpt' },
   { label: 'Visual Studio Code', logo: 'vscode' },
-  { label: 'PgAdmin', logo: 'pgadmin' },
+  { label: 'pgAdmin', logo: 'pgadmin' },
   { label: 'Postman', logo: 'postman' },
   { label: 'Render', logo: 'render' },
   { label: 'Netlify', logo: 'netlify' },
@@ -317,7 +317,7 @@ function MarqueeLogo({ type }: { type: MarqueeLogoType }) {
 
 export function TechMarquee() {
   return (
-    <section aria-label="Technologies et outils utilises" className="bg-[var(--portfolio-bg)] pb-12">
+    <section aria-label="Technologies et outils utilisés" className="bg-[var(--portfolio-bg)] pb-12">
       <div className="border-y-4 border-black bg-white shadow-[0_10px_30px_rgba(0,0,0,0.08)]">
         <div className="relative overflow-hidden py-4">
           <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-white to-transparent" />

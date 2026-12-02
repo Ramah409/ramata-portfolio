@@ -14,6 +14,7 @@ const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xgobvwey';
 const infoCards = [
   {
     icon: Mail,
+    type: 'e-mail',
     title: 'E-mail',
     value: 'ramahsissoko93@gmail.com',
     href: 'https://mail.google.com/mail/u/0/?fs=1&tf=cm&to=ramahsissoko93@gmail.com',
@@ -22,7 +23,8 @@ const infoCards = [
   },
   {
     icon: Phone,
-    title: 'Telephone',
+    type: 'telephone',
+    title: 'Téléphone',
     value: '07 81 53 33 15',
     href: 'tel:+33781533315',
     color: 'bg-[var(--portfolio-accent-mint)]',
@@ -33,7 +35,7 @@ const projectOptions = [
   { value: 'cdi', label: 'CDI' },
   { value: 'cdd', label: 'CDD' },
   { value: 'alternance', label: 'Alternance' },
-  { value: 'site web', label: 'Création d’un site web' },
+  { value: 'site web', label: 'Conception d’un site web' },
   { value: 'amelioration', label: 'Amélioration d’un site existant' },
   { value: 'autre', label: 'Autre demande' },
 ];
@@ -122,7 +124,7 @@ export function ContactSection() {
       });
 
       if (!response.ok) {
-        throw new Error("L'envoi a echoue.");
+        throw new Error('L’envoi a échoué.');
       }
 
       submittedForm.reset();
@@ -175,7 +177,7 @@ export function ContactSection() {
             <div className="absolute -bottom-2 left-0 right-0 h-1 bg-black" />
           </h2>
           <p className="text-base md:text-lg text-black mt-8 max-w-2xl mx-auto">
-            Disponible pour une opportunité professionnelle:  CDI, CDD ou alternance, ou pour créer/améliorer votre site web.
+            Je suis disponible pour un CDI, un CDD ou une alternance. Je peux aussi vous accompagner dans la conception ou la refonte de votre site web.
           </p>
         </motion.div>
 
@@ -268,7 +270,7 @@ export function ContactSection() {
                   className="w-full bg-[var(--portfolio-accent)] hover:bg-[var(--portfolio-accent-dark)] hover:text-white text-black border-4 border-black text-base py-5 transform hover:scale-105 transition-all"
                 >
                   {submitState === 'sending'
-                    ? 'Envoi en cours...'
+                    ? 'Envoi en cours…'
                     : 'Envoyer le message ✨'}
                 </Button>
 
@@ -280,7 +282,7 @@ export function ContactSection() {
 
                 {submitState === 'error' && (
                   <p className="text-sm text-red-700">
-                    L'envoi a echoue. Reessaie dans quelques instants.
+                    L’envoi a échoué. Veuillez réessayer dans quelques instants.
                   </p>
                 )}
               </form>
@@ -310,7 +312,7 @@ export function ContactSection() {
                       href={card.href}
                       onClick={() =>
                         trackEvent('contact_info_click', {
-                          contact_type: card.title.toLowerCase(),
+                          contact_type: card.type,
                           destination: card.href,
                         })
                       }

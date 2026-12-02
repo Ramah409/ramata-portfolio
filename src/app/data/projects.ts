@@ -1,7 +1,7 @@
 import ecommerceLogo from '../../assets/LOGO.png';
 import soramtfrLogo from '../../assets/soramtfr logo.png';
 import staticInterfaceImage from '../../assets/Interface statique.png';
-import traceProjectImage from '../../assets/image.png';
+import teriyawebLogo from '../../assets/teriyaweb-logo.png';
 
 
 export type PortfolioProject = {
@@ -12,6 +12,7 @@ export type PortfolioProject = {
   stack: string[];
   image?: string;
   imageAlt?: string;
+  imageFit?: 'contain' | 'cover';
   demoUrl?: string;
   demoLabel?: string;
   repoUrl?: string;
@@ -30,8 +31,11 @@ export const projects: PortfolioProject[] = [
     title: "TeriyaWeb",
     subtitle: "Site vitrine de services web",
     description:
-      "J’ai créé TeriyaWeb pour présenter mes services de création et de refonte de sites web aux entrepreneurs, aux associations et aux petites structures.",
+      "TeriyaWeb est mon site vitrine. J’y présente mes services de conception et de refonte de sites web pour les entrepreneurs, les associations et les petites structures.",
     stack: ["WordPress", "Elementor", "Astra", "WooCommerce"],
+    image: teriyawebLogo,
+    imageAlt: "Logo de TeriyaWeb",
+    imageFit: 'contain',
     demoUrl: "https://teriyaweb.com/",
     demoLabel: "Visiter le site",
     rotation: 1,
@@ -39,7 +43,7 @@ export const projects: PortfolioProject[] = [
     coverFrom: "#edf7ee",
     coverTo: "#a8c8a0",
     objectifs: [
-      "Présenter mes services de création et de refonte de sites web.",
+      "Présenter mes prestations et expliquer comment j’accompagne un projet web.",
       "Permettre aux personnes intéressées de me contacter pour parler de leur projet.",
     ],
     pointsCles: [
@@ -52,7 +56,7 @@ export const projects: PortfolioProject[] = [
     title: "Projet e-commerce",
     subtitle: "Site web full-stack",
     description:
-      "Un site e-commerce complet avec inscription, connexion, gestion des utilisateurs, catalogue produits et espace administrateur. Le projet repose sur un front-end Angular, une API Spring Boot sécurisée et une base de données PostgreSQL.",
+      "Un site e-commerce complet avec inscription, connexion, gestion des utilisateurs, catalogue de produits et espace d’administration. Le projet repose sur un front-end Angular, une API Spring Boot sécurisée et une base de données PostgreSQL.",
     stack: ["Angular 19", "TypeScript", "HTML", "CSS", "Spring Boot","Java 21","Spring Security","JWT","BCrypt","PostgreSQL"],
     image: ecommerceLogo,
     imageAlt: "Logo du projet e-commerce",
@@ -63,24 +67,24 @@ export const projects: PortfolioProject[] = [
     coverFrom: "#edf7ea",
     coverTo: "#9bc48f",
     objectifs: [
-      "Créer un site e-commerce clair pour présenter des produits d’autodéfense légaux et responsables.",
+      "Concevoir un site e-commerce clair pour présenter des produits d’autodéfense légaux et responsables.",
       "Mettre en place un parcours utilisateur complet : inscription, connexion, catalogue, recherche, panier, favoris et profil.",
       "Relier le front-end Angular à une API Spring Boot avec une base de données PostgreSQL.",
     ],
     pointsCles: [
-      "Site full-stack finalisé avec séparation front-end / back-end.",
+      "Le front-end et le back-end sont développés séparément.",
       "Authentification sécurisée avec JWT, BCrypt et gestion des rôles.",
-      "Projet testé avec Postman et vérifié avec PgAdmin.",
+      "API testée avec Postman et données vérifiées avec pgAdmin.",
       "Déploiement travaillé avec GitHub, Render et Netlify.",
     ],
   },
   {
     id: "Boutique e-commerce – Soramtfr",
-    title: "Création d’une boutique en ligne pour une marque",
-    subtitle: "Création d’une boutique en ligne",
+    title: "Boutique en ligne Soramtfr",
+    subtitle: "Site e-commerce sous WordPress",
     description:
-      "Création d’une boutique en ligne pour Soramtfr, pensée autour d’un univers doux, discret et élégant. Le site met en avant les collections, l’identité de la marque et un parcours simple pour découvrir les pièces, consulter les produits et accéder au panier.",
-    stack: ["WordPress", "WooCommerce", "Elementor", "Woodmart","Stripe","PayPal", "Tidio Chat","Packlink"],
+      "J’ai réalisé la boutique en ligne de Soramtfr dans un univers doux, discret et élégant. Le site met en avant les collections et l’identité de la marque, avec une navigation simple de la découverte des produits au panier.",
+    stack: ["WordPress", "WooCommerce", "Elementor", "WoodMart", "Stripe", "PayPal", "Tidio Chat", "Packlink"],
     image: soramtfrLogo,
     imageAlt: "Logo du projet WordPress",
     demoUrl: "https://www.soramtfr.com/",
@@ -89,14 +93,14 @@ export const projects: PortfolioProject[] = [
     coverFrom: "#e8f4eb",
     coverTo: "#89b497",
     objectifs: [
-      "Créer une boutique en ligne avec WordPress et WooCommerce.",
+      "Mettre en place une boutique en ligne avec WordPress et WooCommerce.",
       "Organiser les produits, les pages et la navigation.",
       "Personnaliser l’identité visuelle et l’expérience d’achat.",
     ],
     pointsCles: [
       "Boutique construite avec WordPress et WooCommerce.",
       "Mise en page personnalisée avec Elementor et WoodMart.",
-      "Gestion des produits, paiements, formulaires, cookies et maintenance.",
+      "Gestion des produits, des paiements, des formulaires et des cookies, ainsi que maintenance du site.",
     ],
   },
   {
@@ -104,10 +108,10 @@ export const projects: PortfolioProject[] = [
     title: "Interface e-commerce statique",
     subtitle: "Site de montres et accessoires",
     description:
-      "Une interface e-commerce statique réalisée en HTML, CSS et JavaScript pour présenter l’univers d’une marque de montres. Le projet met l’accent sur la mise en page, le visuel d’accueil, les catégories produits et l’intégration d’un design inspiré d’une boutique en ligne.",
+      "Une interface e-commerce statique réalisée en HTML, CSS et JavaScript pour présenter l’univers d’une marque de montres. Le projet met l’accent sur la mise en page, le visuel d’accueil et la présentation des catégories de produits.",
     stack: ["HTML", "CSS", "JavaScript"],
     image: staticInterfaceImage,
-    imageAlt: "Capture du projet interface e-commerce statique",
+    imageAlt: "Capture de l’interface e-commerce statique",
     demoUrl: "/projects/interface-ecommerce/index.html",
     repoUrl: "",
     rotation: -2,
@@ -122,38 +126,9 @@ export const projects: PortfolioProject[] = [
     pointsCles: [
       "Interface statique centrée sur l’intégration front-end.",
       "Univers visuel autour des montres, bijoux et accessoires.",
-      "Header, visuel principal, catégories et mise en page e-commerce.",
+      "En-tête, visuel principal, catégories et mise en page e-commerce.",
     ],
   },
-  {
-    id: "PROJET EN COURS",
-    title: "Projet en cours",
-    subtitle: "Plateforme de suivi professionnel",
-    description:
-      "Trace est un projet de plateforme web actuellement en phase d’étude et de conception. Son objectif est d’aider les candidats, étudiants et alternants à centraliser le suivi de leurs candidatures, entretiens et échanges avec les entreprises.",
-    stack: ["React", "TypeScript", "Node.js", "Express","PostgreSQL","Prisma"],
-    image: traceProjectImage,
-    imageAlt: "Capture du projet Trace",
-    demoUrl: "/documents/trace-concept.pdf",
-    demoLabel: "Découvrir le concept",
-    repoUrl: "",
-    rotation: -2,
-    status: "Projet en cours",
-    coverFrom: "#edf7ee",
-    coverTo: "#a8c8a0",
-    objectifs: [
-      "Centraliser le suivi des candidatures, entretiens et relances.",
-      "Conserver un historique des démarches professionnelles.",
-      "Étudier la mise en place d’indicateurs liés aux pratiques de recrutement et au suivi des candidatures.",
-    ],
-    pointsCles: [
-      "Projet actuellement en phase d’étude de marché et de conception.",
-      "Réflexion autour d’un espace candidat dédié au suivi des démarches professionnelles.",
-      "Réflexion autour d’un espace entreprise permettant de compléter certaines informations.",
-      "Tableau de bord envisagé pour visualiser les candidatures et les retours reçus.",
-    ],
-  },
-  
 ];
 
 export const projectsById: Record<string, PortfolioProject> =

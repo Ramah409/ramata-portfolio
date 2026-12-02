@@ -46,7 +46,7 @@ export function SiteFooter() {
             </a>
             <span className="text-[#8fcd48]">•</span>
             <a href="#skills" className="hover:text-[#8fcd48] transition-colors">
-              Competences
+              Compétences
             </a>
             <span className="text-[#8fcd48]">•</span>
             <a href="#contact" className="hover:text-[#8fcd48] transition-colors">

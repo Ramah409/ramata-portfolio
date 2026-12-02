@@ -30,7 +30,7 @@ export function ProjectsSection({ onProjectClick }: ProjectsSectionProps) {
             <div className="absolute -bottom-2 left-0 right-0 h-1 bg-[var(--portfolio-accent)]" />
           </h2>
           <p className="text-base md:text-lg text-black mt-8 max-w-3xl mx-auto">
-            Chaque projet m’a permis de développer ma logique, mon sens du détail et ma capacité à créer des interfaces claires.
+            Chaque projet m’a permis de développer ma logique, mon sens du détail et ma capacité à concevoir des interfaces claires.
           </p>
         </motion.div>
 
@@ -63,7 +63,7 @@ export function ProjectsSection({ onProjectClick }: ProjectsSectionProps) {
                       <img
                         src={project.image}
                         alt={project.imageAlt ?? project.title}
-                        className="w-full h-full object-cover"
+                        className={`w-full h-full ${project.imageFit === 'contain' ? 'object-contain p-4' : 'object-cover'}`}
                       />
                     </div>
                   ) : (

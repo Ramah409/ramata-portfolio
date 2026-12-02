@@ -8,20 +8,20 @@ import { trackEvent } from '../lib/analytics';
 const formationItems = [
  
   {
-    title: 'Conceptrice Développeuse d’Application - Bac+3',
-    details: '2025 - 2026 DesCoDeuses à Paris Formation intensive',
+    title: 'Conceptrice développeuse d’applications (bac + 3)',
+    details: '2025–2026 · DesCoDeuses à Paris · Formation intensive',
   },
   {
-    title: 'Certification CMS : WordPress, Web : Interface',
-    details: 'Depuis 2025 Konexio-Simplon',
+    title: 'Certification CMS : WordPress et interfaces web',
+    details: 'Depuis 2025 · Konexio-Simplon',
   },
   {
-    title: 'BTS Gestion de la PME',
-    details: 'De 2023 à 2024 Lycée Voillaume à Aulnay-sous-Bois',
+    title: 'BTS gestion de la PME',
+    details: '2023–2024 · Lycée Voillaume à Aulnay-sous-Bois',
   },
   {
-    title: 'Bac Professionnel ARCU',
-    details: 'De 2020 à 2021 Lycée Arthur Rimbaud - La Courneuve',
+    title: 'Bac professionnel ARCU',
+    details: '2020–2021 · Lycée Arthur Rimbaud à La Courneuve',
   },
 ];
 
@@ -158,23 +158,22 @@ export function AboutSection() {
               <div className="absolute -top-2 right-12 w-20 h-6 bg-[var(--portfolio-tape)] border border-[var(--portfolio-tape-border)] transform -rotate-6" />
 
               <p className="text-lg text-black leading-relaxed mb-4">
-                Mon parcours ne commence pas directement par le <strong>code.</strong>
-                <br></br>
+                Mon parcours n’a pas commencé par le <strong>code</strong>.
+                <br />
                 Avant de me réorienter vers le développement web,
-                j’ai suivi un BTS Gestion de la PME afin de mieux comprendre l’organisation d’une entreprise, le suivi administratif et la relation client.
+                j’ai suivi un BTS gestion de la PME pour mieux comprendre l’organisation d’une entreprise, le suivi administratif et la relation client.
               </p>
 
               <p className="text-lg text-black leading-relaxed mb-4">
-                Après avoir été formée chez DesCoDeuses en tant que  <strong> conceptrice développeuse d’applications web </strong>, 
-                j’ai confirmé mon intérêt pour la création de sites modernes, clairs et utiles.
-                Aujourd’hui, je construis mon parcours professionnel dans le <strong> développement web full stack </strong>, 
-                Je recherche une première opportunité en entreprise, tout en restant ouverte aux projets web adaptés à mes compétences.
-                
+                Après ma formation de <strong>conceptrice développeuse d’applications web</strong> chez DesCoDeuses,
+                j’ai confirmé mon intérêt pour la conception de sites modernes, clairs et utiles.
+                Aujourd’hui, je recherche une première opportunité en entreprise dans le <strong>développement web full stack</strong>,
+                tout en restant ouverte à des projets qui correspondent à mes compétences.
               </p>
 
               <div className="mt-6 p-4 bg-[var(--portfolio-soft)] border-2 border-black transform -rotate-1">
                 <p className="text-black italic">
-                  Créer des interfaces claires, utiles et bien pensées.
+                  Concevoir des interfaces claires, utiles et bien pensées.
                 </p>
               </div>
             </div>
@@ -244,8 +243,7 @@ export function AboutSection() {
               className="bg-[var(--portfolio-accent-mint)] p-6 border-4 border-black shadow-lg transform -rotate-2"
             >
               <p className="text-black mb-4">
-                <span className="text-xl">💡</span> Voici les principaux
-                langages que j’utilise pour développer mes projets web.
+                <span className="text-xl">💡</span> Voici les technologies et les outils que j’utilise dans mes projets web.
               </p>
             </motion.div>
           </motion.div>

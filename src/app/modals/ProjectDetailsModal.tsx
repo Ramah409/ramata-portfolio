@@ -65,11 +65,11 @@ export function ProjectDetailsModal({
                 }}
               >
                 {project.image ? (
-                  <div className="bg-white border-2 border-black overflow-hidden min-h-[18rem]">
+                  <div className="bg-white border-2 border-black overflow-hidden">
                     <img
                       src={project.image}
                       alt={project.imageAlt ?? project.title}
-                      className="w-full h-full min-h-[18rem] max-h-[26rem] object-cover"
+                      className={`w-full ${project.imageFit === 'contain' ? 'h-36 sm:h-48 object-contain p-4 sm:p-8' : 'h-full min-h-[18rem] max-h-[26rem] object-cover'}`}
                     />
                   </div>
                 ) : (
