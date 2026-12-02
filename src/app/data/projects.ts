@@ -26,6 +26,28 @@ export type PortfolioProject = {
 export const projects: PortfolioProject[] = [
 
   {
+    id: "teriyaweb",
+    title: "TeriyaWeb",
+    subtitle: "Site vitrine de services web",
+    description:
+      "J’ai créé TeriyaWeb pour présenter mes services de création et de refonte de sites web aux entrepreneurs, aux associations et aux petites structures.",
+    stack: ["WordPress", "Elementor", "Astra", "WooCommerce"],
+    demoUrl: "https://teriyaweb.com/",
+    demoLabel: "Visiter le site",
+    rotation: 1,
+    status: "Site vitrine",
+    coverFrom: "#edf7ee",
+    coverTo: "#a8c8a0",
+    objectifs: [
+      "Présenter mes services de création et de refonte de sites web.",
+      "Permettre aux personnes intéressées de me contacter pour parler de leur projet.",
+    ],
+    pointsCles: [
+      "Site réalisé avec WordPress et le thème Astra.",
+      "Mise en page personnalisée avec Elementor.",
+    ],
+  },
+  {
     id: "SITE E-COMMERCE",
     title: "Projet e-commerce",
     subtitle: "Site web full-stack",
